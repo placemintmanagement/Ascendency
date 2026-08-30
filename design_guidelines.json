@@ -1,0 +1,119 @@
+{
+  "theme": "S.H.I.E.L.D. Training Simulation / Stark Industries Interface",
+  "concept": "Cinematic sci-fi typing test where WPM determines your Avenger. High-tech, dark mode, glowing HUD elements.",
+  "typography": {
+    "primary": {
+      "family": "'Orbitron', sans-serif",
+      "usage": "Hero titles, massive countdowns, primary stat numbers (WPM, Accuracy), Avenger reveals.",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&display=swap');"
+    },
+    "secondary": {
+      "family": "'Chakra Petch', sans-serif",
+      "usage": "Subheadings, button text, HUD labels, profile card titles.",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&display=swap');"
+    },
+    "mono": {
+      "family": "'JetBrains Mono', monospace",
+      "usage": "The actual typing text, live code streams, raw data logs, simulation IDs.",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap');"
+    }
+  },
+  "colors": {
+    "background": {
+      "base": "#030712",
+      "panel": "#0B1221",
+      "panel_border": "rgba(0, 229, 255, 0.15)",
+      "glass": "rgba(11, 18, 33, 0.6)"
+    },
+    "text": {
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "muted": "#475569",
+      "typing_default": "#64748B",
+      "typing_correct": "#F8FAFC",
+      "typing_active": "#00E5FF",
+      "typing_error": "#FF3366"
+    },
+    "accents": {
+      "shield_cyan": "#00E5FF",
+      "warning_amber": "#FFB300",
+      "critical_red": "#FF3366"
+    },
+    "character_themes": {
+      "iron_man": {"color": "#FF3366", "name": "Iron Man"},
+      "captain_america": {"color": "#3B82F6", "name": "Captain America"},
+      "thor": {"color": "#00E5FF", "name": "Thor"},
+      "hulk": {"color": "#00E676", "name": "Hulk"},
+      "black_panther": {"color": "#A855F7", "name": "Black Panther"},
+      "spider_man": {"color": "#EF4444", "name": "Spider-Man"},
+      "doctor_strange": {"color": "#F59E0B", "name": "Doctor Strange"},
+      "quicksilver": {"color": "#9CA3AF", "name": "Quicksilver"}
+    }
+  },
+  "visual_enhancers": {
+    "crt_scanlines": "Add a fixed full-screen overlay with pointer-events-none using a repeating-linear-gradient to simulate a S.H.I.E.L.D. monitor. Opacity ~5%.",
+    "glow_shadows": "Use drop-shadow-[0_0_8px_currentColor] on active typing text and key statistics.",
+    "hud_corners": "Decorate main panels with absolute positioned 2x2px borders at corners (e.g., top-left, bottom-right) to look like targeting brackets.",
+    "glassmorphism": "backdrop-blur-xl bg-[#0B1221]/60 border border-cyan-500/20"
+  },
+  "layouts": {
+    "navbar": "Sticky HUD top bar. Left: 'S.H.I.E.L.D. OS v4.2'. Center: Threat Level / System Status marquee. Right: Sound toggle and User Profile.",
+    "hero": "Center focused. Massive 3D/Glowing title. 'Initialize Training' button with sweeping hover effects.",
+    "typing_area": "Max width 3xl. Large mono text. Words look faded until typed. A strict horizontal caret (blinking underscore) tracks position.",
+    "analysis_dashboard": "Bento-grid style pop-up after completion. Left side: Massive WPM. Right side: Accuracy, Errors, Time. Bottom: 'Matching Neural Signature...' progress bar leading to Avenger Reveal."
+  },
+  "components": {
+    "Button": "Sharp edges, NO border-radius. border border-cyan-500 text-cyan-400 bg-transparent hover:bg-cyan-500/10 transition-colors uppercase tracking-widest.",
+    "ProfileCard": "Glassy background, distinct top-border matching the character's hex color. Glowing portrait area.",
+    "TypingSimulator": "Must handle real-time keystrokes. Prevent default browser spellcheck/autocorrect. Use an invisible input or window keydown listener.",
+    "Leaderboard": "Table format mimicking a classified S.H.I.E.L.D. database. Monospace fonts, alternating row opacities."
+  },
+  "animations": {
+    "countdown": "3-2-1-ASSEMBLE. Each number scales from 0.5 to 2.0 while fading out. Use Framer Motion.",
+    "avenger_reveal": "Simulate a 'biometric scan' (a vertical green/cyan line passing over the screen) before flashing the matched Avenger card.",
+    "marquee": "Use react-fast-marquee for ambient system statuses ('SIMULATION SECURE // NEURAL LINK ACTIVE //').",
+    "particles": "Use tsparticles for very subtle floating cyan/grey dust in the background."
+  },
+  "media_and_assets": {
+    "audio": "Implement Web Audio API for typing sounds (subtle mechanical keystrokes), a sci-fi 'swoosh' on reveal, and an error 'buzz'. Include a global mute toggle.",
+    "image_urls": {
+      "background_dark_scifi": {
+        "url": "https://images.unsplash.com/photo-1624139283078-74a0492f2ee3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxkYXJrJTIwc2NpJTIwZmklMjBhYnN0cmFjdCUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzg4MTE0NTY4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Base dark textured background for the application"
+      },
+      "character_proxy_iron_man": {
+        "url": "https://images.unsplash.com/photo-1605474231723-ab1e22c86dda?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHxyZWQlMjBnbG93aW5nJTIwZW5lcmd5fGVufDB8fHx8MTc4ODExNDU2OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Red glowing energy representing Iron Man's signature"
+      },
+      "character_proxy_thor": {
+        "url": "https://images.unsplash.com/photo-1511149755252-35875b273fd6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwzfHxibHVlJTIwbGlnaHRuaW5nJTIwc3Rvcm18ZW58MHx8fHwxNzg4MTE0NTY4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Blue lightning storm representing Thor's signature"
+      },
+      "character_proxy_hulk": {
+        "url": "https://images.unsplash.com/photo-1646444881469-1982aab3e7bd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHxncmVlbiUyMGdsb3dpbmclMjBwYXJ0aWNsZXxlbnwwfHx8fDE3ODgxMTQ1Njh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Green glowing anomaly representing Hulk's gamma signature"
+      },
+      "character_proxy_black_panther": {
+        "url": "https://images.unsplash.com/photo-1610209455607-89e8b3e0e393?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxwdXJwbGUlMjBuZW9uJTIwZ2FsYXh5fGVufDB8fHx8MTc4ODExNDU2OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Purple neon galaxy representing Black Panther's kinetic energy"
+      }
+    }
+  },
+  "libraries": [
+    "framer-motion",
+    "lucide-react",
+    "react-fast-marquee",
+    "@tsparticles/react",
+    "@tsparticles/slim",
+    "sonner"
+  ],
+  "general_ui_ux_guidelines": [
+    "CRITICAL: Do NOT use a generic white-background typing test layout. The entire viewport must feel like a computer terminal inside a Helicarrier.",
+    "Do NOT use standard rounded corners. Use rounded-none or sharp cut-corners (using clip-path or complex borders) for all buttons and cards.",
+    "Never use pure transparent backgrounds for content areas. Always use a highly blurred glass effect or dark solid background.",
+    "Include 'data-testid' on all interactive elements (buttons, inputs, toggles).",
+    "Ensure the typing input mechanism is flawless—WPM calculation must be accurate based on standard (5 characters = 1 word).",
+    "Make the 'Avenger Reveal' feel earned. Add a delay, a scanning animation, and dramatic tension before showing the result.",
+    "Do not use default scrollbars. Implement a custom, thin, glowing cyan scrollbar."
+  ]
+}
