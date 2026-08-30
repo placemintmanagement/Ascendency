@@ -1,28 +1,49 @@
 import React from "react";
 
-// Fixed decorative HUD background: animated grid, floating particles, rotating rings.
+// Fixed decorative comic/HUD background: layered navy gradients, warm glows,
+// radial sunburst, halftone, subtle particles and rotating rings.
 export default function HudBackground() {
-  const particles = Array.from({ length: 26 });
+  const particles = Array.from({ length: 22 });
   return (
-    <div className="fixed inset-0 -z-10 overflow-hidden bg-[#070A1A]" aria-hidden="true">
-      {/* radial glows */}
+    <div className="fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+      {/* deep layered base gradient (not flat) */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            "radial-gradient(circle at 15% 20%, rgba(223,53,13,0.10), transparent 45%), radial-gradient(circle at 85% 75%, rgba(135,83,39,0.08), transparent 45%), radial-gradient(circle at 50% 100%, rgba(223,53,13,0.06), transparent 55%)",
+            "linear-gradient(160deg, #0E1330 0%, #0A0E24 40%, #06091A 75%, #04060F 100%)",
         }}
       />
-      {/* moving grid */}
-      <div className="absolute inset-0 hud-grid opacity-70" />
 
-      {/* comic halftone + speed lines */}
-      <div className="absolute inset-0 halftone opacity-[0.05]" />
-      <div className="absolute inset-0 speed-lines opacity-60" />
+      {/* warm comic glows */}
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(circle at 12% 28%, rgba(223,53,13,0.16), transparent 42%), radial-gradient(circle at 88% 18%, rgba(135,83,39,0.14), transparent 40%), radial-gradient(circle at 70% 90%, rgba(223,53,13,0.10), transparent 50%)",
+        }}
+      />
+
+      {/* comic radial sunburst behind hero (left) */}
+      <div
+        className="absolute -left-40 top-1/4 h-[820px] w-[820px] opacity-[0.10]"
+        style={{
+          background:
+            "repeating-conic-gradient(from 0deg at 50% 50%, #DF350D 0deg 6deg, transparent 6deg 12deg)",
+          maskImage: "radial-gradient(circle, black 0%, transparent 62%)",
+          WebkitMaskImage: "radial-gradient(circle, black 0%, transparent 62%)",
+        }}
+      />
+
+      {/* moving grid */}
+      <div className="absolute inset-0 hud-grid opacity-50" />
+
+      {/* comic halftone */}
+      <div className="absolute inset-0 halftone opacity-[0.06]" />
 
       {/* rotating HUD rings, top-right */}
       <svg
-        className="absolute -top-24 -right-24 w-[420px] h-[420px] text-avred-500/15"
+        className="absolute -top-24 -right-24 w-[420px] h-[420px] text-avred-500/12"
         viewBox="0 0 200 200"
         style={{ animation: "spin 60s linear infinite" }}
       >
@@ -48,18 +69,27 @@ export default function HudBackground() {
         return (
           <span
             key={i}
-            className="absolute rounded-full bg-avred-300/40"
+            className="absolute rounded-full bg-bronze-200/40"
             style={{
               width: size,
               height: size,
               left: `${left}%`,
               top: `${top}%`,
-              boxShadow: "0 0 6px rgba(223,53,13,0.6)",
+              boxShadow: "0 0 6px rgba(226,178,74,0.5)",
               animation: `floaty ${dur}s ease-in-out ${i * 0.3}s infinite`,
             }}
           />
         );
       })}
+
+      {/* vignette for focus + readability */}
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(2,4,10,0.55) 100%)",
+        }}
+      />
 
       <style>{`@keyframes spin { from { transform: rotate(0deg);} to { transform: rotate(360deg);} }`}</style>
     </div>
