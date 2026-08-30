@@ -59,7 +59,7 @@ body {
 .font-display { font-family: 'Oswald', sans-serif; }
 .font-epic { font-family: 'Anton', 'Oswald', sans-serif; letter-spacing: 0.015em; font-weight: 400; }
 .font-fridge { font-family: 'Badaboom', 'Anton', sans-serif; font-weight: 400; }
-.font-adventure { font-family: 'Adventure', 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.04em; }
+.font-adventure { font-family: 'AsteroidBlaster', 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.04em; }
 .font-hud { font-family: 'Chakra Petch', sans-serif; }
 .font-mono-hud { font-family: 'JetBrains Mono', monospace; }
 
@@ -90,6 +90,14 @@ body {
 @font-face {
   font-family: 'Adventure';
   src: url('./fonts/Adventure.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AsteroidBlaster';
+  src: url('./fonts/AsteroidBlaster.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
