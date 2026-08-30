@@ -4,7 +4,7 @@ import { Zap, Volume2, VolumeX, Menu, X } from "lucide-react";
 const LINKS = [
   { id: "home", label: "HOME" },
   { id: "simulator", label: "SIMULATOR" },
-  { id: "avengers", label: "HEROES" },
+  { id: "avengers", label: "ASCENDANCY" },
   { id: "leaderboard", label: "LEADERBOARD" },
   { id: "profile", label: "MY PROFILE" },
 ];
@@ -44,7 +44,7 @@ export default function Navbar({ soundEnabled, onToggleSound, onEnterSimulation,
             <Zap className="h-5 w-5 text-avred-300" />
           </span>
           <span className="text-left leading-none">
-            <span className="block font-fridge text-base font-800 tracking-[0.12em] text-gold">HERO</span>
+            <span className="block font-fridge text-base font-800 tracking-[0.12em] text-gold">ASCENDANCY</span>
             <span className="block font-hud text-[9px] tracking-[0.3em] text-avred-400/70">TYPING INITIATIVE</span>
           </span>
         </button>

@@ -75,7 +75,7 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
               className="comic-btn flex items-center justify-center gap-2 bg-navy-800 px-8 py-4 font-fridge text-lg tracking-[0.12em] text-cream hover:bg-navy-700"
             >
               <Users className="h-5 w-5" />
-              VIEW HEROES
+              VIEW ASCENDANCY
             </button>
           </motion.div>
 

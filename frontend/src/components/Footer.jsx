@@ -9,7 +9,7 @@ export default function Footer() {
           <span className="grid h-8 w-8 place-items-center border border-avred-400/50 bg-avred-400/10 clip-hud">
             <Zap className="h-4 w-4 text-avred-300" />
           </span>
-          <span className="font-fridge text-base font-800 tracking-[0.1em] text-gold">HERO TYPING INITIATIVE</span>
+          <span className="font-fridge text-base font-800 tracking-[0.1em] text-gold">ASCENDANCY TYPING INITIATIVE</span>
         </div>
         <p className="max-w-md font-hud text-xs leading-relaxed text-slate-500">
           An original hero-training simulation. All mission text and hero identities are original. Character artwork is placeholder imagery.

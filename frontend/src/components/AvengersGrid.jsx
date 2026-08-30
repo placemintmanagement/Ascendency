@@ -13,9 +13,9 @@ export default function AvengersGrid({ currentAvengerId }) {
           viewport={{ once: true }}
           className="mb-14 text-center"
         >
-          <div className="font-mono-hud text-[11px] tracking-[0.4em] text-avred-400/70">HERO ROSTER</div>
+          <div className="font-mono-hud text-[11px] tracking-[0.4em] text-avred-400/70">ASCENDANCY ROSTER</div>
           <h2 className="mt-3 font-adventure text-5xl tracking-wide text-cream sm:text-6xl">
-            THE <span className="text-gold">HEROES</span>
+            THE <span className="text-gold">ASCENDANCY</span>
           </h2>
           <p className="mx-auto mt-4 max-w-xl font-hud text-base text-slate-400">
             Ten classifications. Your typing performance determines which one you become. Higher accuracy unlocks higher tiers.
