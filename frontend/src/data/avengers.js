@@ -1,8 +1,10 @@
 // Original hero roster. Assignment is based on "adjusted WPM" = wpm * (accuracy/100),
 // so high speed with poor accuracy will NOT beat lower speed with high accuracy.
 // Thresholds are easy to edit here. Add new heroes by extending this array.
+import novaImg from "../assets/nova.png";
 
 const img = (u) => `${u}&w=900&auto=format&fit=crop`;
+
 
 export const AVENGERS = [
   {
@@ -15,7 +17,7 @@ export const AVENGERS = [
     maxWpm: 20,
     minPerformance: 0,
     color: "#8AA073",
-    image: img("https://images.unsplash.com/photo-1596727147705-61a532a659bd?crop=entropy&cs=srgb&fm=jpg&q=85"),
+    image: novaImg,
     description: "Every legend begins with a spark.",
     typingTrait: "Building fundamentals",
     quote: "Every legend begins with a spark.",
