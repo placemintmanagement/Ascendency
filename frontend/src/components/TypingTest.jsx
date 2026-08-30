@@ -184,7 +184,7 @@ export default function TypingTest({ onClose, sounds, onResult }) {
               data-testid="mission-briefing"
             >
               <div className="font-mono-hud text-[10px] tracking-[0.35em] text-slate-500">MISSION BRIEFING</div>
-              <h2 className="mt-2 font-epic text-3xl font-800 tracking-tight text-gold sm:text-4xl">
+              <h2 className="mt-2 font-fridge text-3xl font-800 tracking-tight text-gold sm:text-4xl">
                 CONFIGURE SIMULATION
               </h2>
 

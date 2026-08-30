@@ -30,7 +30,7 @@ export default function ProfilePanel({ stats, onEnterSimulation }) {
           className="mb-10 text-center"
         >
           <div className="font-mono-hud text-[11px] tracking-[0.4em] text-avred-400/70">AGENT DOSSIER</div>
-          <h2 className="mt-3 font-epic text-4xl font-900 tracking-tight text-cream sm:text-5xl">
+          <h2 className="mt-3 font-fridge text-4xl font-900 tracking-tight text-cream sm:text-5xl">
             YOUR S.H.I.E.L.D. <span className="text-gold">PROFILE</span>
           </h2>
         </motion.div>

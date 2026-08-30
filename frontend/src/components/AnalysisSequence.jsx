@@ -32,7 +32,7 @@ export default function AnalysisSequence({ metrics, onComplete }) {
       <motion.div
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
-        className="mb-2 font-epic text-2xl font-800 tracking-widest text-gold sm:text-3xl"
+        className="mb-2 font-fridge text-2xl font-800 tracking-widest text-gold sm:text-3xl"
       >
         SIMULATION COMPLETE
       </motion.div>
@@ -68,7 +68,7 @@ export default function AnalysisSequence({ metrics, onComplete }) {
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            className="mt-6 text-center font-epic text-lg font-800 tracking-widest text-gold"
+            className="mt-6 text-center font-fridge text-lg font-800 tracking-widest text-gold"
           >
             AVENGER MATCH FOUND
           </motion.div>

@@ -43,7 +43,7 @@ export default function Leaderboard({ refreshKey }) {
           <div className="flex items-center justify-center gap-2 font-mono-hud text-[11px] tracking-[0.4em] text-avred-400/70">
             <Database className="h-3.5 w-3.5" /> CLASSIFIED DATABASE
           </div>
-          <h2 className="mt-3 font-epic text-4xl font-900 tracking-tight text-cream sm:text-5xl">
+          <h2 className="mt-3 font-fridge text-4xl font-900 tracking-tight text-cream sm:text-5xl">
             GLOBAL <span className="text-gold">LEADERBOARD</span>
           </h2>
         </motion.div>

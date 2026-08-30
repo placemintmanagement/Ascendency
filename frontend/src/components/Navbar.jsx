@@ -44,7 +44,7 @@ export default function Navbar({ soundEnabled, onToggleSound, onEnterSimulation,
             <Zap className="h-5 w-5 text-avred-300" />
           </span>
           <span className="text-left leading-none">
-            <span className="block font-epic text-base font-800 tracking-[0.12em] text-gold">AVENGERS</span>
+            <span className="block font-fridge text-base font-800 tracking-[0.12em] text-gold">AVENGERS</span>
             <span className="block font-hud text-[9px] tracking-[0.3em] text-avred-400/70">TYPING INITIATIVE</span>
           </span>
         </button>

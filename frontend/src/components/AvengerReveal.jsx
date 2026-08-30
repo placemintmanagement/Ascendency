@@ -23,7 +23,7 @@ export default function AvengerReveal({ avenger, onComplete }) {
       <motion.div
         initial={{ opacity: 0, scale: 1.2 }}
         animate={{ opacity: 1, scale: 1 }}
-        className="font-epic text-3xl font-900 tracking-[0.2em] text-gold"
+        className="font-fridge text-3xl font-900 tracking-[0.2em] text-gold"
       >
         YOU ARE...
       </motion.div>
@@ -72,7 +72,7 @@ export default function AvengerReveal({ avenger, onComplete }) {
               />
             </div>
             <div
-              className="mt-6 font-epic text-5xl font-900 tracking-tight text-glow sm:text-6xl"
+              className="mt-6 font-fridge text-5xl font-900 tracking-tight text-slant text-glow sm:text-6xl"
               style={{ color }}
             >
               {avenger.name.toUpperCase()}

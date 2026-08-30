@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Orbitron:wght@400;500;700;800;900&family=Chakra+Petch:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Orbitron:wght@400;500;700;800;900&family=Chakra+Petch:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -57,9 +57,37 @@ body {
 }
 
 .font-display { font-family: 'Oswald', sans-serif; }
-.font-epic { font-family: 'Bebas Neue', 'Oswald', sans-serif; letter-spacing: 0.03em; font-weight: 400; }
+.font-epic { font-family: 'Anton', 'Oswald', sans-serif; letter-spacing: 0.015em; font-weight: 400; }
+.font-fridge { font-family: 'Badaboom', 'Anton', sans-serif; font-weight: 400; }
 .font-hud { font-family: 'Chakra Petch', sans-serif; }
 .font-mono-hud { font-family: 'JetBrains Mono', monospace; }
+
+@font-face {
+  font-family: 'Fridge';
+  src: url('./fonts/Fridge.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FarFromHome';
+  src: url('./fonts/FarFromHomecoming.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Badaboom';
+  src: url('./fonts/Badaboom.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Aggressive superhero slant */
+.text-slant { display: inline-block; transform: skewX(-9deg); }
 
 /* Metallic gold movie-logo text treatment */
 .text-gold {
