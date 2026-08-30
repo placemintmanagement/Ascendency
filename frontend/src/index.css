@@ -60,6 +60,7 @@ body {
 .font-epic { font-family: 'Anton', 'Oswald', sans-serif; letter-spacing: 0.015em; font-weight: 400; }
 .font-fridge { font-family: 'Badaboom', 'Anton', sans-serif; font-weight: 400; }
 .font-adventure { font-family: 'MightyAvengers', 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.04em; }
+.font-mask { font-family: 'MaskedMarvel', 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.02em; }
 .font-hud { font-family: 'Chakra Petch', sans-serif; }
 .font-mono-hud { font-family: 'JetBrains Mono', monospace; }
 
@@ -106,6 +107,14 @@ body {
 @font-face {
   font-family: 'MightyAvengers';
   src: url('./fonts/MightyAvengers.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MaskedMarvel';
+  src: url('./fonts/maskb.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
