@@ -35,7 +35,7 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="font-fridge text-6xl leading-[0.95] tracking-wide sm:text-7xl lg:text-8xl"
+            className="font-adventure text-6xl leading-[1.05] tracking-wide sm:text-7xl lg:text-8xl"
           >
             <span className="text-gold">HOW FAST</span>
             <br />
