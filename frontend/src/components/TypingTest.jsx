@@ -180,9 +180,11 @@ export default function TypingTest({ onClose, sounds, onResult }) {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -10 }}
-              className="glass hud-corners p-6 clip-hud sm:p-8"
+              className="comic-card relative overflow-hidden bg-navy-800 p-6 sm:p-8"
+              style={{ boxShadow: "6px 6px 0 rgba(0,0,0,0.55)" }}
               data-testid="mission-briefing"
             >
+              <div className="pointer-events-none absolute inset-0 halftone opacity-[0.05]" />
               <div className="font-mono-hud text-[10px] tracking-[0.35em] text-slate-500">MISSION BRIEFING</div>
               <h2 className="mt-2 font-fridge text-3xl font-800 tracking-tight text-gold sm:text-4xl">
                 CONFIGURE SIMULATION
@@ -196,13 +198,13 @@ export default function TypingTest({ onClose, sounds, onResult }) {
                       key={m.id}
                       onClick={() => setModeId(m.id)}
                       data-testid={`mode-${m.id}`}
-                      className={`border px-3 py-4 text-center transition-all clip-hud ${
+                      className={`comic-btn px-3 py-4 text-center ${
                         modeId === m.id
-                          ? "border-avred-400 bg-avred-400/15 text-avred-200 glow-primary"
-                          : "border-slate-700/60 bg-black/20 text-slate-400 hover:border-avred-500/40"
+                          ? "bg-avred-500 text-cream"
+                          : "bg-navy-800 text-slate-300 hover:bg-navy-700"
                       }`}
                     >
-                      <div className="font-display text-lg font-800">{m.tag}</div>
+                      <div className="font-fridge text-xl">{m.tag}</div>
                       <div className="mt-1 font-hud text-[10px] tracking-wide">{m.label}</div>
                     </button>
                   ))}
@@ -234,10 +236,10 @@ export default function TypingTest({ onClose, sounds, onResult }) {
                       key={c.id}
                       onClick={() => setCategoryId(c.id)}
                       data-testid={`category-${c.id}`}
-                      className={`border px-4 py-2 font-hud text-xs tracking-widest transition-all clip-hud ${
+                      className={`comic-btn px-4 py-2 font-hud text-xs tracking-widest ${
                         categoryId === c.id
-                          ? "border-bronze-400 bg-bronze-400/15 text-bronze-200"
-                          : "border-slate-700/60 bg-black/20 text-slate-400 hover:border-bronze-500/40"
+                          ? "bg-bronze-500 text-cream"
+                          : "bg-navy-800 text-slate-300 hover:bg-navy-700"
                       }`}
                     >
                       {c.label.toUpperCase()}
@@ -261,9 +263,9 @@ export default function TypingTest({ onClose, sounds, onResult }) {
               <button
                 onClick={beginCountdown}
                 data-testid="start-simulation"
-                className="group mt-8 flex w-full items-center justify-center gap-2 overflow-hidden border border-avred-400 bg-avred-400/10 px-8 py-4 font-hud text-sm font-600 tracking-[0.3em] text-avred-200 transition-all hover:bg-avred-400/20 hover:text-cream clip-hud glow-primary sm:w-auto"
+                className="comic-btn group mt-8 flex w-full items-center justify-center gap-2 overflow-hidden bg-avred-500 px-8 py-4 font-fridge text-lg tracking-[0.1em] text-cream ink-outline hover:bg-avred-400 sm:w-auto"
               >
-                <Play className="h-4 w-4" /> INITIALIZE SIMULATION
+                <Play className="h-5 w-5" /> INITIALIZE SIMULATION
               </button>
             </motion.div>
           )}
@@ -281,7 +283,7 @@ export default function TypingTest({ onClose, sounds, onResult }) {
               data-testid="typing-active"
             >
               <StatsBar wpm={typing.wpm} accuracy={typing.accuracy} errors={typing.errors} timeLeft={typing.timeLeft} />
-              <div className="glass hud-corners p-6 clip-hud sm:p-8">
+              <div className="comic-card bg-navy-800 p-6 sm:p-8" style={{ boxShadow: "6px 6px 0 rgba(0,0,0,0.55)" }}>
                 <TypingBox passage={passage} index={typing.index} entries={typing.entries} active />
               </div>
               <div className="text-center font-mono-hud text-[10px] tracking-[0.3em] text-slate-600">

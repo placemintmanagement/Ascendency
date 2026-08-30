@@ -8,12 +8,12 @@ export default function CharacterCard({ avenger, index, highlighted }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.5, delay: (index % 4) * 0.06 }}
-      whileHover={{ y: -8 }}
-      className="group relative overflow-hidden clip-hud"
+      whileHover={{ y: -8, rotate: index % 2 ? 1 : -1 }}
+      className="comic-card group relative overflow-hidden bg-navy-800"
       data-testid={`character-card-${avenger.id}`}
-      style={{ border: `1px solid ${highlighted ? avenger.color : "rgba(148,163,184,0.18)"}` }}
+      style={{ boxShadow: `6px 6px 0 ${avenger.color}` }}
     >
-      <div className="absolute inset-x-0 top-0 z-10 h-1 transition-all" style={{ background: avenger.color }} />
+      <div className="absolute inset-x-0 top-0 z-20 h-1.5" style={{ background: avenger.color }} />
       <div className="relative h-52 overflow-hidden">
         <img
           src={avenger.image}
@@ -21,41 +21,50 @@ export default function CharacterCard({ avenger, index, highlighted }) {
           loading="lazy"
           className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-110"
         />
-        <div className="absolute inset-0" style={{ background: `linear-gradient(180deg, transparent 30%, #0B0F2A 95%)` }} />
-        <div
-          className="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-          style={{ boxShadow: `inset 0 0 60px ${avenger.color}66` }}
-        />
-        <div className="absolute left-3 top-3 flex items-center gap-2">
-          <span className="border px-2 py-0.5 font-mono-hud text-[9px] tracking-widest" style={{ borderColor: `${avenger.color}88`, color: avenger.color }}>
-            {avenger.tier.toUpperCase()}
+        {/* comic halftone shading */}
+        <div className="pointer-events-none absolute inset-0 halftone opacity-20 mix-blend-multiply" />
+        <div className="absolute inset-0" style={{ background: `linear-gradient(180deg, transparent 25%, #0B0F2A 96%)` }} />
+        {/* bold ink base line under image */}
+        <div className="absolute inset-x-0 bottom-0 z-10 h-[3px] bg-[#08090f]" />
+        {/* starburst tier badge */}
+        <div className="absolute left-2 top-2 z-10 grid h-14 w-14 place-items-center">
+          <span className="starburst absolute inset-0" style={{ background: avenger.color }} />
+          <span className="starburst absolute inset-[3px] bg-[#08090f]" />
+          <span className="relative font-display text-[9px] font-800 uppercase tracking-tight text-cream">
+            {avenger.tier}
           </span>
         </div>
       </div>
 
-      <div className="bg-[#0B0F2A]/90 p-5">
-        <h3 className="font-display text-xl font-800 tracking-tight" style={{ color: avenger.color }}>
+      <div className="relative bg-navy-800 p-5">
+        <div className="pointer-events-none absolute inset-0 halftone opacity-[0.04]" />
+        <h3
+          className="relative font-fridge text-2xl tracking-wide ink-outline"
+          style={{ color: avenger.color }}
+        >
           {avenger.name.toUpperCase()}
         </h3>
-        <div className="mt-0.5 font-hud text-[11px] tracking-[0.2em] text-slate-500">{avenger.role.toUpperCase()}</div>
-        <p className="mt-3 font-hud text-sm leading-relaxed text-slate-400">{avenger.description}</p>
+        <div className="relative mt-1 inline-block bg-[#08090f] px-2 py-0.5 font-hud text-[10px] tracking-[0.2em] text-cream/90">
+          {avenger.role.toUpperCase()}
+        </div>
+        <p className="relative mt-3 font-hud text-sm leading-relaxed text-slate-300">{avenger.description}</p>
 
-        <div className="mt-4 max-h-0 overflow-hidden opacity-0 transition-all duration-500 group-hover:max-h-40 group-hover:opacity-100">
-          <div className="space-y-2 border-t border-slate-700/50 pt-3 font-mono-hud text-[11px]">
+        <div className="relative mt-4 max-h-0 overflow-hidden opacity-0 transition-all duration-500 group-hover:max-h-40 group-hover:opacity-100">
+          <div className="space-y-2 border-t-2 border-dashed border-slate-600/50 pt-3 font-mono-hud text-[11px]">
             <div className="flex justify-between">
-              <span className="text-slate-500">TYPING TRAIT</span>
-              <span className="text-slate-300">{avenger.typingTrait}</span>
+              <span className="text-slate-400">TYPING TRAIT</span>
+              <span className="text-slate-200">{avenger.typingTrait}</span>
             </div>
             <div className="flex justify-between">
-              <span className="text-slate-500">SPEED TIER (adj. WPM)</span>
-              <span style={{ color: avenger.color }}>
+              <span className="text-slate-400">SPEED TIER (adj. WPM)</span>
+              <span className="font-800" style={{ color: avenger.color }}>
                 {avenger.minWpm}
                 {avenger.maxWpm >= 9999 ? "+" : `–${avenger.maxWpm}`}
               </span>
             </div>
             <div className="flex justify-between">
-              <span className="text-slate-500">RANK</span>
-              <span className="text-slate-300">{avenger.rank}</span>
+              <span className="text-slate-400">RANK</span>
+              <span className="text-slate-200">{avenger.rank}</span>
             </div>
           </div>
         </div>

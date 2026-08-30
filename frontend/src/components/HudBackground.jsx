@@ -16,6 +16,10 @@ export default function HudBackground() {
       {/* moving grid */}
       <div className="absolute inset-0 hud-grid opacity-70" />
 
+      {/* comic halftone + speed lines */}
+      <div className="absolute inset-0 halftone opacity-[0.05]" />
+      <div className="absolute inset-0 speed-lines opacity-60" />
+
       {/* rotating HUD rings, top-right */}
       <svg
         className="absolute -top-24 -right-24 w-[420px] h-[420px] text-avred-500/15"

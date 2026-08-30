@@ -72,10 +72,11 @@ AVENGERS TYPING INITIATIVE
       data-testid="result-card"
     >
       <div
-        className="glass hud-corners relative overflow-hidden p-6 clip-hud sm:p-8"
-        style={{ borderColor: `${avenger.color}55`, boxShadow: `0 0 40px ${avenger.color}22` }}
+        className="comic-card relative overflow-hidden bg-navy-800 p-6 sm:p-8"
+        style={{ boxShadow: `8px 8px 0 ${avenger.color}` }}
       >
-        <div className="absolute inset-x-0 top-0 h-1" style={{ background: avenger.color }} />
+        <div className="pointer-events-none absolute inset-0 halftone opacity-[0.05]" />
+        <div className="absolute inset-x-0 top-0 h-1.5" style={{ background: avenger.color }} />
 
         <div className="text-center font-mono-hud text-[10px] tracking-[0.4em] text-slate-500">
           S.H.I.E.L.D. ANALYSIS // SIMULATION COMPLETE
@@ -144,28 +145,28 @@ AVENGERS TYPING INITIATIVE
           <button
             onClick={onRetry}
             data-testid="result-retry"
-            className="flex items-center justify-center gap-2 border border-avred-400 bg-avred-400/10 px-6 py-3 font-hud text-sm tracking-[0.2em] text-avred-200 transition-colors hover:bg-avred-400/20 clip-hud"
+            className="comic-btn flex items-center justify-center gap-2 bg-avred-500 px-6 py-3 font-fridge text-base tracking-[0.08em] text-cream hover:bg-avred-400"
           >
             <RotateCw className="h-4 w-4" /> RUN SIMULATION AGAIN
           </button>
           <button
             onClick={onViewStats}
             data-testid="result-view-stats"
-            className="flex items-center justify-center gap-2 border border-slate-600/60 px-6 py-3 font-hud text-sm tracking-[0.2em] text-slate-300 transition-colors hover:border-avred-500/50 hover:text-avred-300 clip-hud"
+            className="comic-btn flex items-center justify-center gap-2 bg-navy-700 px-6 py-3 font-fridge text-base tracking-[0.08em] text-cream hover:bg-navy-800"
           >
             <User className="h-4 w-4" /> VIEW MY STATS
           </button>
           <button
             onClick={doShare}
             data-testid="result-share"
-            className="flex items-center justify-center gap-2 border border-slate-600/60 px-6 py-3 font-hud text-sm tracking-[0.2em] text-slate-300 transition-colors hover:border-bronze-500/50 hover:text-bronze-300 clip-hud"
+            className="comic-btn flex items-center justify-center gap-2 bg-navy-700 px-6 py-3 font-fridge text-base tracking-[0.08em] text-cream hover:bg-navy-800"
           >
             <Share2 className="h-4 w-4" /> SHARE MY AVENGER
           </button>
           <button
             onClick={doCopy}
             data-testid="result-copy"
-            className="flex items-center justify-center gap-2 border border-slate-600/60 px-6 py-3 font-hud text-sm tracking-[0.2em] text-slate-300 transition-colors hover:border-sage-500/50 hover:text-sage-300 clip-hud"
+            className="comic-btn flex items-center justify-center gap-2 bg-navy-700 px-6 py-3 font-fridge text-base tracking-[0.08em] text-cream hover:bg-navy-800"
           >
             {copied ? <><Check className="h-4 w-4 text-sage-400" /> COPIED</> : <><Copy className="h-4 w-4" /> COPY RESULT</>}
           </button>

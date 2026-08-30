@@ -37,7 +37,7 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="font-fridge text-6xl leading-[0.95] tracking-wide sm:text-7xl lg:text-8xl"
           >
-            <span className="text-gold">HOW FAST</span>
+            <span className="ink-red">HOW FAST</span>
             <br />
             <span className="text-gold">CAN YOU TYPE?</span>
           </motion.h1>
@@ -62,18 +62,18 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
             <button
               onClick={onEnterSimulation}
               data-testid="hero-enter-simulation"
-              className="group relative flex items-center justify-center gap-2 overflow-hidden border border-avred-400 bg-avred-400/10 px-8 py-4 font-hud text-sm font-600 tracking-[0.25em] text-avred-200 transition-all hover:bg-avred-400/20 hover:text-cream clip-hud glow-primary"
+              className="comic-btn group relative flex items-center justify-center gap-2 overflow-hidden bg-avred-500 px-8 py-4 font-fridge text-lg tracking-[0.12em] text-cream ink-outline hover:bg-avred-400"
             >
-              <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-avred-400/30 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+              <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-cream/25 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
               ENTER THE SIMULATION
-              <ChevronRight className="h-4 w-4" />
+              <ChevronRight className="h-5 w-5" />
             </button>
             <button
               onClick={onViewAvengers}
               data-testid="hero-view-avengers"
-              className="flex items-center justify-center gap-2 border border-slate-600/60 bg-transparent px-8 py-4 font-hud text-sm tracking-[0.25em] text-slate-300 transition-colors hover:border-avred-500/50 hover:text-avred-300 clip-hud"
+              className="comic-btn flex items-center justify-center gap-2 bg-navy-800 px-8 py-4 font-fridge text-lg tracking-[0.12em] text-cream hover:bg-navy-700"
             >
-              <Users className="h-4 w-4" />
+              <Users className="h-5 w-5" />
               VIEW AVENGERS
             </button>
           </motion.div>

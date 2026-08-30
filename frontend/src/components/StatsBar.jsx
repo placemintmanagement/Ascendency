@@ -15,7 +15,7 @@ export default function StatsBar({ wpm, accuracy, errors, timeLeft }) {
       {ITEMS.map((it) => {
         const Icon = it.icon;
         return (
-          <div key={it.key} className="glass hud-corners px-4 py-3 clip-hud" data-testid={`stat-${it.key}`}>
+          <div key={it.key} className="comic-card bg-navy-800 px-4 py-3" style={{ boxShadow: "4px 4px 0 rgba(0,0,0,0.55)" }} data-testid={`stat-${it.key}`}>
             <div className="flex items-center gap-2 font-mono-hud text-[9px] tracking-[0.25em] text-slate-500">
               <Icon className="h-3 w-3" /> {it.label}
             </div>

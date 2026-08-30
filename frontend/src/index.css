@@ -123,6 +123,49 @@ body {
 /* Aggressive superhero slant */
 .text-slant { display: inline-block; transform: skewX(-9deg); }
 
+/* ===== Comic-book utilities ===== */
+.halftone {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.6) 22%, transparent 24%);
+  background-size: 5px 5px;
+}
+.halftone-red {
+  background-image: radial-gradient(rgba(223, 53, 13, 0.55) 22%, transparent 24%);
+  background-size: 6px 6px;
+}
+.halftone-gold {
+  background-image: radial-gradient(rgba(226, 178, 74, 0.5) 22%, transparent 24%);
+  background-size: 7px 7px;
+}
+.speed-lines {
+  background: repeating-linear-gradient(115deg, transparent 0 16px, rgba(255, 255, 255, 0.02) 16px 17px);
+}
+.ink-outline {
+  text-shadow:
+    -1.5px -1.5px 0 #08090f, 1.5px -1.5px 0 #08090f,
+    -1.5px 1.5px 0 #08090f, 1.5px 1.5px 0 #08090f,
+    0 3px 0 rgba(0, 0, 0, 0.4);
+}
+.ink-red {
+  color: #F6EFE4;
+  text-shadow:
+    -2px -2px 0 #DF350D, 2px -2px 0 #DF350D,
+    -2px 2px 0 #DF350D, 2px 2px 0 #DF350D,
+    -3px 3px 0 rgba(0, 0, 0, 0.35);
+}
+.comic-btn {
+  border: 3px solid #08090f;
+  box-shadow: 4px 4px 0 #08090f;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+.comic-btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #08090f; }
+.comic-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #08090f; }
+.comic-card {
+  border: 3px solid #08090f;
+}
+.starburst {
+  clip-path: polygon(50% 0%, 63% 22%, 90% 12%, 79% 38%, 100% 50%, 79% 62%, 90% 88%, 63% 78%, 50% 100%, 37% 78%, 10% 88%, 21% 62%, 0% 50%, 21% 38%, 10% 12%, 37% 22%);
+}
+
 /* Metallic gold movie-logo text treatment */
 .text-gold {
   background: linear-gradient(180deg, #FFF6D6 0%, #F6DC92 28%, #E7BB5C 52%, #CF9636 74%, #A06A24 100%);
