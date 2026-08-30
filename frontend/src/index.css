@@ -147,10 +147,7 @@ body {
 }
 .ink-red {
   color: #F6EFE4;
-  text-shadow:
-    -2px -2px 0 #DF350D, 2px -2px 0 #DF350D,
-    -2px 2px 0 #DF350D, 2px 2px 0 #DF350D,
-    -3px 3px 0 rgba(0, 0, 0, 0.35);
+  text-shadow: 4px 4px 0 #DF350D;
 }
 .comic-btn {
   border: 3px solid #08090f;
