@@ -7,9 +7,9 @@ import { getAvengerById } from "../data/avengers";
 function EasterEgg({ result }) {
   let egg = null;
   if (result.accuracy >= 100) egg = { title: "PERFECT EXECUTION", body: "Flawless. Not a single misfire." };
-  else if (result.wpm >= 130) egg = { title: "QUICKSILVER PROTOCOL ACTIVATED", body: "The system couldn't keep up." };
-  else if (result.wpm >= 120) egg = { title: "S.H.I.E.L.D. NOTICE", body: "Enhanced typing ability detected." };
-  else if (result.wpm >= 100) egg = { title: "STARK INDUSTRIES ALERT", body: "Okay... that's fast." };
+  else if (result.wpm >= 130) egg = { title: "SOVEREIGN PROTOCOL ACTIVATED", body: "The system couldn't keep up." };
+  else if (result.wpm >= 120) egg = { title: "COMMAND NOTICE", body: "Enhanced typing ability detected." };
+  else if (result.wpm >= 100) egg = { title: "OVERDRIVE ALERT", body: "Okay... that's fast." };
   if (!egg) return null;
   return (
     <motion.div
@@ -31,7 +31,7 @@ export default function ResultCard({ result, avenger, progression, newAchievemen
   const [copied, setCopied] = useState(false);
 
   const shareText = `━━━━━━━━━━━━━━━━━━━━
-AVENGERS TYPING INITIATIVE
+HERO TYPING INITIATIVE
 
    ${avenger.name.toUpperCase()}
 
@@ -45,7 +45,7 @@ AVENGERS TYPING INITIATIVE
   const doShare = async () => {
     if (navigator.share) {
       try {
-        await navigator.share({ title: "Avengers Typing Initiative", text: shareText });
+        await navigator.share({ title: "Hero Typing Initiative", text: shareText });
         return;
       } catch {
         /* fall through to copy */
@@ -79,7 +79,7 @@ AVENGERS TYPING INITIATIVE
         <div className="absolute inset-x-0 top-0 h-1.5" style={{ background: avenger.color }} />
 
         <div className="text-center font-mono-hud text-[10px] tracking-[0.4em] text-slate-500">
-          S.H.I.E.L.D. ANALYSIS // SIMULATION COMPLETE
+          HERO ANALYSIS // SIMULATION COMPLETE
         </div>
 
         <div className="mt-6 flex flex-col items-center gap-5 sm:flex-row sm:items-center sm:gap-6">
@@ -95,7 +95,7 @@ AVENGERS TYPING INITIATIVE
               {avenger.name.toUpperCase()}
             </div>
             <div className="mt-1 font-hud text-xs tracking-[0.2em] text-slate-400">
-              {avenger.tier.toUpperCase()} TIER · {avenger.rank.toUpperCase()}
+              {avenger.tier.toUpperCase()} CLASS — {avenger.rank.toUpperCase()}
             </div>
           </div>
         </div>
@@ -161,7 +161,7 @@ AVENGERS TYPING INITIATIVE
             data-testid="result-share"
             className="comic-btn flex items-center justify-center gap-2 bg-navy-700 px-6 py-3 font-fridge text-base tracking-[0.08em] text-cream hover:bg-navy-800"
           >
-            <Share2 className="h-4 w-4" /> SHARE MY AVENGER
+            <Share2 className="h-4 w-4" /> SHARE MY HERO
           </button>
           <button
             onClick={doCopy}

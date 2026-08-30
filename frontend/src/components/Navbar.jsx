@@ -4,7 +4,7 @@ import { Zap, Volume2, VolumeX, Menu, X } from "lucide-react";
 const LINKS = [
   { id: "home", label: "HOME" },
   { id: "simulator", label: "SIMULATOR" },
-  { id: "avengers", label: "AVENGERS" },
+  { id: "avengers", label: "HEROES" },
   { id: "leaderboard", label: "LEADERBOARD" },
   { id: "profile", label: "MY PROFILE" },
 ];
@@ -28,7 +28,7 @@ export default function Navbar({ soundEnabled, onToggleSound, onEnterSimulation,
         <div className="marquee-track py-1 text-[10px] tracking-[0.35em] text-avred-400/60 font-mono-hud">
           {Array.from({ length: 2 }).map((_, k) => (
             <span key={k} className="px-6">
-              S.H.I.E.L.D. NETWORK ONLINE &nbsp;//&nbsp; NEURAL LINK ACTIVE &nbsp;//&nbsp; THREAT LEVEL: LOW &nbsp;//&nbsp; SIMULATION SECURE &nbsp;//&nbsp; SPEED PROTOCOL ENGAGED &nbsp;//&nbsp;
+              HERO NETWORK ONLINE &nbsp;//&nbsp; NEURAL LINK ACTIVE &nbsp;//&nbsp; THREAT LEVEL: LOW &nbsp;//&nbsp; SIMULATION SECURE &nbsp;//&nbsp; SPEED PROTOCOL ENGAGED &nbsp;//&nbsp;
             </span>
           ))}
         </div>
@@ -44,7 +44,7 @@ export default function Navbar({ soundEnabled, onToggleSound, onEnterSimulation,
             <Zap className="h-5 w-5 text-avred-300" />
           </span>
           <span className="text-left leading-none">
-            <span className="block font-fridge text-base font-800 tracking-[0.12em] text-gold">AVENGERS</span>
+            <span className="block font-fridge text-base font-800 tracking-[0.12em] text-gold">HERO</span>
             <span className="block font-hud text-[9px] tracking-[0.3em] text-avred-400/70">TYPING INITIATIVE</span>
           </span>
         </button>

@@ -28,7 +28,7 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-avred-400" />
             </span>
             <span className="font-mono-hud text-[10px] tracking-[0.4em] text-avred-300">
-              S.H.I.E.L.D. // TYPING INITIATIVE
+              HERO INITIATIVE // TYPING PROTOCOL
             </span>
           </motion.div>
 
@@ -51,7 +51,7 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
           >
             Enter the simulation. Prove your speed.
             <br />
-            <span className="text-slate-300">Discover which Avenger you are.</span>
+            <span className="text-slate-300">Discover which Hero you are.</span>
           </motion.p>
 
           <motion.div
@@ -75,7 +75,7 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
               className="comic-btn flex items-center justify-center gap-2 bg-navy-800 px-8 py-4 font-fridge text-lg tracking-[0.12em] text-cream hover:bg-navy-700"
             >
               <Users className="h-5 w-5" />
-              VIEW AVENGERS
+              VIEW HEROES
             </button>
           </motion.div>
 
@@ -130,7 +130,7 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
       </div>
 
       <div className="pointer-events-none absolute bottom-6 left-1/2 -translate-x-1/2 font-mono-hud text-[10px] tracking-[0.3em] text-slate-600">
-        SCROLL TO ASSEMBLE ↓
+        SCROLL TO DEPLOY ↓
       </div>
     </section>
   );

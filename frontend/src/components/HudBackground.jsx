@@ -1,25 +1,42 @@
 import React from "react";
-import poster from "../assets/poster.png";
 
-// Fixed background: the Infinity War poster itself, very heavily blurred and
-// darkened so its color essence shows through without hurting readability.
+// Fixed background: heavily-blurred abstract color field (warm core, cosmic
+// navy edges). Original artwork — no third-party imagery.
 export default function HudBackground() {
+  const blobs = [
+    { c: "#FF9A3C", x: "50%", y: "26%", s: 620, o: 0.4 },
+    { c: "#DF350D", x: "50%", y: "40%", s: 560, o: 0.4 },
+    { c: "#7A1E0A", x: "46%", y: "58%", s: 640, o: 0.42 },
+    { c: "#C0521A", x: "50%", y: "104%", s: 720, o: 0.5 },
+    { c: "#3A2E7A", x: "8%", y: "14%", s: 520, o: 0.36 },
+    { c: "#274C9E", x: "92%", y: "16%", s: 520, o: 0.32 },
+    { c: "#1A1140", x: "10%", y: "82%", s: 560, o: 0.5 },
+    { c: "#120E2E", x: "90%", y: "86%", s: 560, o: 0.5 },
+  ];
+
   return (
     <div className="fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
-      {/* deep base (fills any gaps around the blurred image) */}
+      {/* deep base */}
       <div className="absolute inset-0" style={{ background: "#05060F" }} />
 
-      {/* the poster, blown up and very heavily blurred */}
-      <img
-        src={poster}
-        alt=""
-        aria-hidden="true"
-        className="absolute left-1/2 top-1/2 h-[135%] w-[135%] -translate-x-1/2 -translate-y-1/2 object-cover"
-        style={{ filter: "blur(70px) saturate(1.15) brightness(0.72)", transform: "translate(-50%, -50%) scale(1.15)" }}
-      />
-
-      {/* darken + settle for readability */}
-      <div className="absolute inset-0" style={{ background: "rgba(6,8,20,0.5)" }} />
+      {/* heavily blurred color field */}
+      <div className="absolute inset-0" style={{ filter: "blur(90px)" }}>
+        {blobs.map((b, i) => (
+          <span
+            key={i}
+            className="absolute rounded-full"
+            style={{
+              width: b.s,
+              height: b.s,
+              left: b.x,
+              top: b.y,
+              transform: "translate(-50%, -50%)",
+              background: b.c,
+              opacity: b.o,
+            }}
+          />
+        ))}
+      </div>
 
       {/* faint grid + halftone texture */}
       <div className="absolute inset-0 hud-grid opacity-15" />

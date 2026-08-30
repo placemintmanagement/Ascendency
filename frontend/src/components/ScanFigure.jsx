@@ -1,7 +1,7 @@
 import React from "react";
 
 // Holographic armored hero rotating on a turntable while a scan beam sweeps —
-// as if a candidate is being body-scanned by S.H.I.E.L.D.
+// as if a candidate is being body-scanned by the Hero Initiative.
 export default function ScanFigure() {
   return (
     <div className="pointer-events-none absolute inset-0 grid place-items-center" aria-hidden="true">

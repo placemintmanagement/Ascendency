@@ -31,7 +31,7 @@ export default function ProfilePanel({ stats, onEnterSimulation }) {
         >
           <div className="font-mono-hud text-[11px] tracking-[0.4em] text-avred-400/70">AGENT DOSSIER</div>
           <h2 className="mt-3 font-fridge text-4xl font-900 tracking-tight text-cream sm:text-5xl">
-            YOUR S.H.I.E.L.D. <span className="text-gold">PROFILE</span>
+            HERO INITIATIVE <span className="text-gold">PROFILE</span>
           </h2>
         </motion.div>
 
@@ -49,7 +49,7 @@ export default function ProfilePanel({ stats, onEnterSimulation }) {
             <div>
               <div className="font-display text-xl font-800 tracking-widest text-slate-300">NO AGENT PROFILE DETECTED</div>
               <p className="mx-auto mt-2 max-w-sm font-hud text-sm text-slate-500">
-                Complete your first simulation to generate your S.H.I.E.L.D. profile and unlock your Avenger.
+                Complete your first simulation to generate your Hero Initiative profile and unlock your Avenger.
               </p>
             </div>
             <button
@@ -78,12 +78,12 @@ export default function ProfilePanel({ stats, onEnterSimulation }) {
                 </div>
               )}
               <div className="text-center sm:text-left">
-                <div className="font-mono-hud text-[10px] tracking-[0.3em] text-slate-500">CURRENT AVENGER</div>
+                <div className="font-mono-hud text-[10px] tracking-[0.3em] text-slate-500">CURRENT HERO</div>
                 <div className="font-display text-3xl font-900" style={{ color: avenger?.color }}>
                   {avenger?.name?.toUpperCase()}
                 </div>
                 <div className="mt-1 font-hud text-xs tracking-[0.2em] text-slate-400">
-                  HIGHEST RANK: <span className="text-avred-300">{(highest || avenger)?.rank?.toUpperCase()}</span>
+                  HIGHEST CLASS: <span className="text-avred-300">{(highest || avenger)?.rank?.toUpperCase()}</span>
                 </div>
               </div>
             </motion.div>

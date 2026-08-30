@@ -26,7 +26,7 @@ const TIER_ORDER = AVENGERS.map((a) => a.id);
 const MODES = [
   { id: "quick", label: "Quick Battle", seconds: 15, tag: "15s" },
   { id: "standard", label: "Standard Mission", seconds: 30, tag: "30s" },
-  { id: "training", label: "Avengers Training", seconds: 60, tag: "60s" },
+  { id: "training", label: "Hero Training", seconds: 60, tag: "60s" },
   { id: "endgame", label: "Endgame", seconds: 120, tag: "120s" },
   { id: "custom", label: "Custom", seconds: 45, tag: "??s" },
 ];
@@ -61,6 +61,7 @@ export default function TypingTest({ onClose, sounds, onResult }) {
         errors: data.errors,
         performance: perf,
         consistency,
+        heroIndex: AVENGERS.findIndex((a) => a.id === matched.id),
       };
 
       const prevStats = loadStats();
@@ -255,7 +256,7 @@ export default function TypingTest({ onClose, sounds, onResult }) {
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   maxLength={24}
-                  placeholder="e.g. StarkMode"
+                  placeholder="e.g. NovaByte"
                   className="w-full max-w-sm border border-avred-500/40 bg-black/40 px-4 py-3 font-mono-hud text-avred-100 outline-none placeholder:text-slate-600 focus:border-avred-400"
                 />
               </div>

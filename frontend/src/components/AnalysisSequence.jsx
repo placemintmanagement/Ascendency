@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 
-// Dramatic "S.H.I.E.L.D. is analyzing you" sequence before the reveal.
+// Dramatic analysis sequence before the hero reveal.
 export default function AnalysisSequence({ metrics, onComplete }) {
   const [line, setLine] = useState(0);
 
@@ -42,7 +42,7 @@ export default function AnalysisSequence({ metrics, onComplete }) {
 
       <div className="glass hud-corners w-full max-w-md p-6 clip-hud">
         <div className="mb-4 font-mono-hud text-[10px] tracking-[0.3em] text-avred-400/70">
-          S.H.I.E.L.D. DATABASE // ACCESSING CANDIDATE PROFILE
+          HERO DATABASE // ACCESSING CANDIDATE PROFILE
         </div>
         <div className="space-y-3">
           {rows.map((r, i) => (
@@ -70,7 +70,7 @@ export default function AnalysisSequence({ metrics, onComplete }) {
             animate={{ opacity: 1 }}
             className="mt-6 text-center font-fridge text-lg font-800 tracking-widest text-gold"
           >
-            AVENGER MATCH FOUND
+            HERO PROFILE IDENTIFIED
           </motion.div>
         )}
       </div>

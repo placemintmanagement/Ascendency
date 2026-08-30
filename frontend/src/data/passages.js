@@ -2,11 +2,11 @@
 // Categories are easy to extend. `random` pulls from all pools.
 
 export const PASSAGE_CATEGORIES = [
-  { id: "avengers", label: "Avengers" },
-  { id: "shield", label: "S.H.I.E.L.D." },
-  { id: "infinity", label: "Infinity War" },
-  { id: "stark", label: "Stark Industries" },
-  { id: "wakanda", label: "Wakanda" },
+  { id: "avengers", label: "Heroes" },
+  { id: "shield", label: "Command" },
+  { id: "infinity", label: "Cataclysm" },
+  { id: "stark", label: "Vertex Labs" },
+  { id: "wakanda", label: "Meridian" },
   { id: "random", label: "Random" },
 ];
 
@@ -32,7 +32,7 @@ const POOLS = {
     "Genius is not magic, it is relentless iteration performed faster than anyone thinks possible. Design, test, fail, refine, and repeat until the impossible becomes routine. In this workshop the future is not predicted, it is engineered one brilliant line at a time.",
   ],
   wakanda: [
-    "Beneath the mountains lies a technology centuries ahead of the world above, guarded by those who understand that true power protects rather than conquers. The vibranium hums with quiet energy, waiting for hands wise enough to wield it responsibly.",
+    "Beneath the mountains lies a technology centuries ahead of the world above, guarded by those who understand that true power protects rather than conquers. The prime-alloy core hums with quiet energy, waiting for hands wise enough to wield it responsibly.",
     "A nation hidden from the world has flourished in silence, blending ancient tradition with science that borders on the miraculous. Here the future and the past walk side by side, and every citizen carries the duty to guard the secret they have inherited.",
     "The heart of the kingdom beats in rhythm with its people, steady and unbreakable. When the call to defend comes, the warriors move with a grace that turns strength into art, proving that discipline and honor remain the deadliest weapons of all.",
   ],

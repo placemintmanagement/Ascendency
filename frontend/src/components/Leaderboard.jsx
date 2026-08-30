@@ -58,7 +58,7 @@ export default function Leaderboard({ refreshKey }) {
             <span>RANK</span>
             <span>AGENT</span>
             <span className="text-right">WPM</span>
-            <span className="text-right">AVENGER</span>
+            <span className="text-right">HERO</span>
           </div>
 
           {loading && (

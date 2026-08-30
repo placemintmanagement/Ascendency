@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
-const SEQUENCE = ["3", "2", "1", "ASSEMBLE."];
+const SEQUENCE = ["3", "2", "1", "DEPLOY."];
 
 export default function Countdown({ onComplete, onBeep }) {
   const [step, setStep] = useState(0);
@@ -18,7 +18,7 @@ export default function Countdown({ onComplete, onBeep }) {
   }, [step]);
 
   const current = SEQUENCE[step];
-  const isAssemble = current === "ASSEMBLE.";
+  const isAssemble = current === "DEPLOY.";
 
   return (
     <div className="flex min-h-[50vh] flex-col items-center justify-center" data-testid="countdown">
