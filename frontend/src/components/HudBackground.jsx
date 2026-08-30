@@ -6,32 +6,32 @@ export default function HudBackground() {
   const particles = Array.from({ length: 22 });
   return (
     <div className="fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
-      {/* deep layered base gradient (not flat) */}
+      {/* deep layered base gradient — cosmic navy edges */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(160deg, #0E1330 0%, #0A0E24 40%, #06091A 75%, #04060F 100%)",
+            "radial-gradient(ellipse at 50% 42%, #241026 0%, #16112E 34%, #0A0E24 62%, #05070F 100%)",
         }}
       />
 
-      {/* warm comic glows */}
+      {/* Infinity War fiery core: warm amber/orange center fading to navy */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            "radial-gradient(circle at 12% 28%, rgba(223,53,13,0.16), transparent 42%), radial-gradient(circle at 88% 18%, rgba(135,83,39,0.14), transparent 40%), radial-gradient(circle at 70% 90%, rgba(223,53,13,0.10), transparent 50%)",
+            "radial-gradient(ellipse at 50% 40%, rgba(255,140,40,0.16), transparent 34%), radial-gradient(ellipse at 50% 42%, rgba(223,53,13,0.14), transparent 46%), radial-gradient(circle at 14% 22%, rgba(90,70,180,0.12), transparent 40%), radial-gradient(circle at 88% 24%, rgba(60,90,190,0.10), transparent 42%)",
         }}
       />
 
-      {/* comic radial sunburst behind hero (left) */}
+      {/* comic radial sunburst behind hero — warm amber, subtle */}
       <div
-        className="absolute -left-40 top-1/4 h-[820px] w-[820px] opacity-[0.10]"
+        className="absolute left-1/2 top-[36%] h-[900px] w-[900px] -translate-x-1/2 -translate-y-1/2 opacity-[0.07]"
         style={{
           background:
-            "repeating-conic-gradient(from 0deg at 50% 50%, #DF350D 0deg 6deg, transparent 6deg 12deg)",
-          maskImage: "radial-gradient(circle, black 0%, transparent 62%)",
-          WebkitMaskImage: "radial-gradient(circle, black 0%, transparent 62%)",
+            "repeating-conic-gradient(from 0deg at 50% 50%, #FF8C28 0deg 6deg, transparent 6deg 12deg)",
+          maskImage: "radial-gradient(circle, black 0%, transparent 60%)",
+          WebkitMaskImage: "radial-gradient(circle, black 0%, transparent 60%)",
         }}
       />
 
