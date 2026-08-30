@@ -34,7 +34,7 @@ export default function Navbar({ soundEnabled, onToggleSound, onEnterSimulation,
         </div>
       </div>
 
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
         <button
           onClick={() => go("home")}
           className="group flex items-center gap-3"

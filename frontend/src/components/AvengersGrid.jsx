@@ -6,7 +6,7 @@ import CharacterCard from "./CharacterCard";
 export default function AvengersGrid({ currentAvengerId }) {
   return (
     <section id="avengers" className="relative py-24" data-testid="avengers-section">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}

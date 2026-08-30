@@ -15,7 +15,7 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
         <div className="scan-beam absolute left-0 top-0 h-px w-full bg-gradient-to-r from-transparent via-avred-400/50 to-transparent" />
       </div>
 
-      <div className="mx-auto grid w-full max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
+      <div className="mx-auto grid w-full max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
         <div>
           <motion.div
             initial={{ opacity: 0, y: 16 }}
