@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { ChevronRight, Users, Activity, Shield, Radio } from "lucide-react";
+import ScanFigure from "./ScanFigure";
 
 export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
   return (
@@ -109,12 +110,12 @@ export default function Hero({ onEnterSimulation, onViewAvengers, stats }) {
               <circle cx="150" cy="150" r="120" fill="none" stroke="currentColor" strokeWidth="0.6" strokeDasharray="4 6" style={{ animation: "spin 40s linear infinite", transformOrigin: "center" }} />
               <circle cx="150" cy="150" r="90" fill="none" stroke="currentColor" strokeWidth="0.5" />
               <circle cx="150" cy="150" r="60" fill="none" stroke="rgba(135,83,39,0.6)" strokeWidth="0.6" strokeDasharray="2 4" style={{ animation: "spin 24s linear infinite reverse", transformOrigin: "center" }} />
-              <circle cx="150" cy="150" r="4" fill="currentColor" />
               {[0, 60, 120, 180, 240, 300].map((a) => {
                 const rad = (a * Math.PI) / 180;
-                return <line key={a} x1={150} y1={150} x2={150 + 120 * Math.cos(rad)} y2={150 + 120 * Math.sin(rad)} stroke="currentColor" strokeWidth="0.3" opacity="0.4" />;
+                return <line key={a} x1={150} y1={150} x2={150 + 120 * Math.cos(rad)} y2={150 + 120 * Math.sin(rad)} stroke="currentColor" strokeWidth="0.3" opacity="0.25" />;
               })}
             </svg>
+            <ScanFigure />
             <div className="absolute left-6 top-6 font-mono-hud text-[10px] tracking-widest text-avred-400/70">
               <div className="flex items-center gap-2"><Radio className="h-3 w-3" /> RECRUITMENT SCAN</div>
               <div className="mt-1 text-slate-500">ID #A-04291</div>
