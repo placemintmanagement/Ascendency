@@ -14,7 +14,7 @@ export default function AvengersGrid({ currentAvengerId }) {
           className="mb-14 text-center"
         >
           <div className="font-mono-hud text-[11px] tracking-[0.4em] text-avred-400/70">ASCENDANCY ROSTER</div>
-          <h2 className="mt-3 font-adventure text-5xl tracking-wide text-cream sm:text-6xl">
+          <h2 className="mt-3 font-adventure text-5xl leading-[1.15] pb-1 tracking-wide text-cream sm:text-6xl">
             THE <span className="text-gold">ASCENDANCY</span>
           </h2>
           <p className="mx-auto mt-4 max-w-xl font-hud text-base text-slate-400">

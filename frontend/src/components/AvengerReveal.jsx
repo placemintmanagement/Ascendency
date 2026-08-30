@@ -72,7 +72,7 @@ export default function AvengerReveal({ avenger, onComplete }) {
               />
             </div>
             <div
-              className="mt-6 font-fridge text-5xl font-900 tracking-tight text-slant text-glow sm:text-6xl"
+              className="mt-6 font-fridge text-5xl font-900 leading-[1.1] pb-1 tracking-tight text-slant text-glow sm:text-6xl"
               style={{ color }}
             >
               {avenger.name.toUpperCase()}

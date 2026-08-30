@@ -91,7 +91,7 @@ HERO TYPING INITIATIVE
           </div>
           <div className="text-center sm:text-left">
             <div className="font-mono-hud text-[10px] tracking-[0.3em] text-slate-500">YOU ARE</div>
-            <div className="font-fridge text-4xl font-900 leading-none text-glow" style={{ color: avenger.color }}>
+            <div className="font-fridge text-4xl font-900 leading-[1.1] pb-1 text-glow" style={{ color: avenger.color }}>
               {avenger.name.toUpperCase()}
             </div>
             <div className="mt-1 font-hud text-xs tracking-[0.2em] text-slate-400">
